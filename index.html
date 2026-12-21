@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>حاسبة خامات إنتاج الألواح</title>
+<meta name="claude:search" content="موقع حاسبة خامات إنتاج ألواح الكلادينج (ACP). يحسب الألمنيوم الأمامي والخلفي والبولي إيثيلين والفيلم اللاصق وفيلم الحماية وزمن التشغيل لأي تشغيلة، ويحول وزن كويل الألمنيوم إلى عدد ألواح. تصميم داكن وفاتح مع تبويبات وبطاقات أرقام وجداول وإعدادات قابلة للتعديل.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f5f4;--sf:#fff;--sf2:#eef3f1;--tx:#13201c;--mut:#5d6c66;--bd:#d9e1de;--ac:#0b7a62;--ac2:#14a37f;--acs:#dff3ec;--hd1:#0a2e27;--hd2:#0f5a49;--in:#fffbe6;--inb:#e6d88a;--wr:#b45309;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1412;--sf:#16201d;--sf2:#1c2824;--tx:#e7efec;--mut:#92a39d;--bd:#2a3a35;--ac:#3ed1a8;--ac2:#2bb08b;--acs:#10372e;--hd1:#06130f;--hd2:#0c3a2f;--in:#2a2712;--inb:#5c5320;--wr:#f0a35a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1412;--sf:#16201d;--sf2:#1c2824;--tx:#e7efec;--mut:#92a39d;--bd:#2a3a35;--ac:#3ed1a8;--ac2:#2bb08b;--acs:#10372e;--hd1:#06130f;--hd2:#0c3a2f;--in:#2a2712;--inb:#5c5320;--wr:#f0a35a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;line-height:1.6}
+header{background:linear-gradient(135deg,var(--hd1),var(--hd2));color:#fff;padding:26px 16px 0}
+.hw,.w{max-width:1120px;margin:0 auto}
+.br{display:flex;align-items:center;gap:14px}
+.br svg{flex:none}
+h1{margin:0;font-size:24px;font-weight:700}
+.br p{margin:2px 0 0;font-size:13px;opacity:.8}
+nav{display:flex;gap:4px;margin-top:20px;overflow-x:auto}
+nav button{font:inherit;font-size:14px;color:#cfe5de;background:transparent;border:0;padding:11px 18px;cursor:pointer;border-radius:10px 10px 0 0;white-space:nowrap}
+nav button.on{background:var(--bg);color:var(--ac);font-weight:700}
+.w{padding:20px 16px 48px}
+section{display:none}section.on{display:block}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.k{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;position:relative;overflow:hidden}
+.k:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(var(--ac),var(--ac2))}
+.k span{font-size:12px;color:var(--mut)}
+.k b{display:block;font-size:24px;color:var(--ac);line-height:1.3}
+.k small{font-size:11px;color:var(--mut)}
+.cd{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:16px}
+.cd h2{margin:0 0 4px;font-size:17px}
+.cd>p{margin:0 0 12px;color:var(--mut);font-size:13px}
+.sc{overflow-x:auto;border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:760px}
+th{background:var(--sf2);color:var(--mut);font-size:12px;font-weight:600;padding:9px 6px;text-align:center;white-space:nowrap;position:sticky;top:0}
+td{padding:6px;text-align:center;border-bottom:1px solid var(--bd);white-space:nowrap}
+td.o{font-variant-numeric:tabular-nums;font-weight:600}
+tfoot td{background:var(--acs);color:var(--ac);font-weight:700;border:0}
+input,select{font:inherit;font-size:14px;color:var(--tx);background:var(--in);border:1px solid var(--inb);border-radius:8px;padding:7px 8px;width:100%;min-width:64px;text-align:center}
+select{text-align-last:center}
+input:focus,select:focus{outline:2px solid var(--ac);outline-offset:1px}
+.bt{font:inherit;font-size:14px;cursor:pointer;border-radius:9px;border:1px solid var(--ac);background:var(--acs);color:var(--ac);padding:8px 16px;margin-top:12px;margin-inline-end:8px}
+.bt.p{background:var(--ac);color:#fff}
+.x{border:0;background:transparent;color:var(--wr);cursor:pointer;font-size:18px;padding:2px 8px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.fl label{display:block;font-size:12px;color:var(--mut);margin-bottom:3px}
+.rs{margin-top:14px;padding:14px;border-radius:12px;background:var(--acs);color:var(--ac);text-align:center}
+.rs b{font-size:30px;display:block}
+.rs span{font-size:13px}
+.eq{display:grid;grid-template-columns:1fr 1.4fr;gap:0;font-size:14px}
+.eq div{padding:10px 12px;border-bottom:1px solid var(--bd)}
+.eq .a{color:var(--mut)}
+.eq .b{font-weight:600;direction:ltr;text-align:right;font-family:Consolas,monospace}
+.nt{font-size:12px;color:var(--mut);margin-top:10px}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 30px}
+@media print{header nav,.bt,.x,footer{display:none}section{display:block!important}header{background:none;color:#000}}
+</style>
+</head>
+<body>
+<header><div class="hw">
+<div class="br">
+<svg width="46" height="46" viewBox="0 0 46 46" fill="none"><rect width="46" height="46" rx="12" fill="#14a37f"/><path d="M10 17l13-6 13 6-13 6z" fill="#fff"/><path d="M10 23l13 6 13-6M10 29l13 6 13-6" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" opacity=".75"/></svg>
+<div><h1>حاسبة خامات إنتاج الألواح</h1><p>خط ACP JET-PH-1600 · حساب الخامات والكويلات والتشغيلات</p></div>
+</div>
+<nav id="nav"><button data-t="a" class="on">التشغيلة</button><button data-t="b">من كويل لألواح</button><button data-t="c">رولات اللاصق والحماية</button><button data-t="d">المعادلات</button><button data-t="e">الإعدادات</button></nav>
+</div></header>
+
+<div class="w">
+<section id="a" class="on">
+<div class="kp" id="bk"></div>
+<div class="cd"><h2>مدخلات التشغيلة</h2><p>الخانات الصفراء للتعديل. الكميات شاملة الهالك، والألمنيوم الخلفي أكبر من الأمامي بالنسبة المحددة في الإعدادات.</p>
+<div class="sc"><table><thead><tr><th>اللون</th><th>عدد الألواح</th><th>السمك</th><th>المقاس</th><th>ألمنيوم أمامي (كجم)</th><th>ألمنيوم خلفي (كجم)</th><th>بولي إيثيلين (كجم)</th><th>فيلم لاصق (كجم)</th><th>فيلم حماية (م²)</th><th>طول الكويل (م)</th><th>زمن التشغيل (ساعة)</th><th></th></tr></thead>
+<tbody id="bb"></tbody><tfoot id="bf"></tfoot></table></div>
+<button class="bt p" id="ab">+ إضافة لون</button></div>
+</section>
+
+<section id="b">
+<div class="kp" id="ck"></div>
+<div class="cd"><h2>من وزن الكويل إلى عدد الألواح</h2><p>اكتب الوزن الصافي (من غير البكرة) وعرض الكويل وسمكه وطول اللوح. الصفوف المعبأة أرقام كويلات كفافي، وسمك 0.038 ومقاس 2.80 افتراض لحد ما تأكدهم من الكارت.</p>
+<div class="sc"><table><thead><tr><th>اللون</th><th>وش / باك</th><th>الوزن الصافي (كجم)</th><th>عرض الكويل (م)</th><th>سمك الألمنيوم (مم)</th><th>طول اللوح (م)</th><th>طول الكويل (م)</th><th>عدد الألواح</th><th></th></tr></thead><tbody id="cb"></tbody></table></div>
+<button class="bt p" id="ac">+ إضافة كويل</button></div>
+<div class="cd"><h2>الألواح الممكنة لكل لون</h2><p>الرقم هو الأقل بين ألواح الوش وألواح الباك.</p>
+<div class="sc"><table><thead><tr><th>اللون</th><th>ألواح من الوش</th><th>ألواح من الباك</th><th>الممكن</th></tr></thead><tbody id="cs"></tbody><tfoot id="cf"></tfoot></table></div></div>
+</section>
+
+<section id="c"><div class="g2">
+<div class="cd"><h2>رول الفيلم اللاصق</h2><p>كام لوح يكفي الرول من وزنه.</p>
+<div class="fl"><div><label>وزن الرول (كجم)</label><input type="number" data-g="A" data-k="w" step="any"></div><div><label>المقاس</label><select data-g="A" data-k="s" data-num="1" class="sz"></select></div></div>
+<div class="rs"><b id="ar">-</b><span>لوح من الرول الواحد</span></div></div>
+<div class="cd"><h2>رول فيلم الحماية</h2><p>اكتب طول الرول من الكارت وعرضه.</p>
+<div class="fl"><div><label>طول الرول (م)</label><input type="number" data-g="P" data-k="l" step="any"></div><div><label>عرض الرول (م)</label><input type="number" data-g="P" data-k="w" step="any"></div><div><label>المقاس</label><select data-g="P" data-k="s" data-num="1" class="sz"></select></div></div>
+<div class="rs"><b id="pr">-</b><span>لوح من الرول الواحد (وش واحد)</span></div></div>
+</div></section>
+
+<section id="d"><div class="cd"><h2>المعادلات</h2><p>N عدد الألواح · L طول اللوح · A مساحة اللوح = L × W · C عرض الكويل · t سمك الوش (مم) · h الهالك</p>
+<div class="eq" id="eq"></div></div></section>
+
+<section id="e">
+<div class="cd"><h2>الإعدادات العامة</h2><p>بتتحفظ في متصفحك وتفضل موجودة في المرة الجاية.</p>
+<div class="fl" id="sg"></div></div>
+<div class="cd"><h2>المقاسات</h2><div class="sc"><table><thead><tr><th>الاسم</th><th>الطول L (م)</th><th>العرض W (م)</th><th>عرض الكويل C (م)</th><th>المساحة A (م²)</th></tr></thead><tbody id="zb"></tbody></table></div></div>
+<div class="cd"><h2>السمك</h2><p>استهلاك البولي إيثيلين تقديري، عايره من وزن لوح فعلي.</p><div class="sc"><table><thead><tr><th>سمك اللوح (مم)</th><th>سمك وش الألمنيوم (مم)</th><th>بولي إيثيلين (كجم/م²)</th></tr></thead><tbody id="tb"></tbody></table></div>
+<button class="bt" id="rst">استرجاع الإعدادات الافتراضية</button></div>
+</section>
+</div>
+<footer>للطباعة أو الحفظ PDF استخدم Export من صفحة الأداة. الأرقام تقديرية وتعتمد على المدخلات والإعدادات.</footer>
+
+<script>
+const D=()=>({S:{dens:2.72,waste:5,back:2,adh:0.08,speed:1.4,sizes:[{n:"متر وربع (1.25 × 3.20)",L:3.2,W:1.25,C:1.27},{n:"متر ونص (1.50 × 3.50)",L:3.5,W:1.5,C:1.52},{n:"1.30 × 2.80 (ألواح 2 مم)",L:2.8,W:1.3,C:1.32}],th:{2:{t:0.038,pe:1.8},4:{t:0.22,pe:3.3}}},
+B:[{c:"أبيض",n:500,t:4,s:0},{c:"أسود",n:300,t:4,s:1},{c:"كافيه",n:1000,t:2,s:2}],
+K:[["أبيض","وش",1036],["أبيض","باك",1118],["بيج","وش",1077],["بيج","وش",1117],["كافيه","وش",991],["كافيه","باك",994],["رمادي فاتح","وش",1007],["رمادي فاتح","باك",1010],["أسود","وش",810],["أسود","باك",1038],["رمادي غامق","وش",897],["رمادي غامق","باك",954],["سيلفر","وش",974],["سيلفر","باك",980],["بيج","باك",1425]].map(a=>({c:a[0],sd:a[1],w:a[2],cw:1.32,t:0.038,L:2.8})),
+A:{w:94,s:2},P:{l:1000,w:1.33,s:2}});
+let{S,B,K,A,P}=D();
+try{const d=JSON.parse(localStorage.getItem("clc2"));if(d){S=d.S;B=d.B;K=d.K;A=d.A;P=d.P}}catch(e){}
+const $=s=>document.querySelector(s),f=(x,d=1)=>isFinite(x)?x.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d}):"-";
+const save=()=>{try{localStorage.setItem("clc2",JSON.stringify({S,B,K,A,P}))}catch(e){}};
+const LB={dens:"كثافة الألمنيوم",waste:"الهالك %",back:"زيادة الألمنيوم الخلفي %",adh:"استهلاك اللاصق (كجم/م²)",speed:"سرعة الخط (م/دقيقة)"};
+const I=(g,i,k,v,x="")=>`<input type="${typeof v=="number"?"number":"text"}" step="any" data-g="${g}" data-i="${i}" data-k="${k}" value="${v}" ${x}>`;
+const so=(s)=>S.sizes.map((z,j)=>`<option value="${j}" ${j==s?"selected":""}>${z.n}</option>`).join("");
+const sel=(g,i,k,s)=>`<select data-g="${g}" data-i="${i}" data-k="${k}" data-num="1">${so(s)}</select>`;
+const cl='list="cl"';
+function drawB(){$("#bb").innerHTML=B.map((r,i)=>`<tr><td>${I("B",i,"c",r.c,cl)}</td><td>${I("B",i,"n",r.n)}</td><td><select data-g="B" data-i="${i}" data-k="t" data-num="1"><option value="2" ${r.t==2?"selected":""}>2 مم</option><option value="4" ${r.t==4?"selected":""}>4 مم</option></select></td><td>${sel("B",i,"s",r.s)}</td>${'<td class="o"></td>'.repeat(7)}<td>${B.length>1?`<button class="x" data-del="B${i}">×</button>`:""}</td></tr>`).join("")+'<datalist id="cl">'+["أبيض","بيج","كافيه","رمادي فاتح","رمادي غامق","سيلفر","أسود","أصفر"].map(c=>`<option value="${c}">`).join("")+"</datalist>"}
+function drawK(){$("#cb").innerHTML=K.map((r,i)=>`<tr><td>${I("K",i,"c",r.c,cl)}</td><td><select data-g="K" data-i="${i}" data-k="sd"><option ${r.sd=="وش"?"selected":""}>وش</option><option ${r.sd=="باك"?"selected":""}>باك</option></select></td><td>${I("K",i,"w",r.w)}</td><td>${I("K",i,"cw",r.cw)}</td><td>${I("K",i,"t",r.t)}</td><td>${I("K",i,"L",r.L)}</td><td class="o"></td><td class="o"></td><td><button class="x" data-del="K${i}">×</button></td></tr>`).join("")}
+function drawS(){
+ $("#sg").innerHTML=Object.keys(LB).map(k=>`<div><label>${LB[k]}</label>${I("S",0,k,S[k])}</div>`).join("");
+ $("#zb").innerHTML=S.sizes.map((z,i)=>`<tr><td>${I("Z",i,"n",z.n)}</td><td>${I("Z",i,"L",z.L)}</td><td>${I("Z",i,"W",z.W)}</td><td>${I("Z",i,"C",z.C)}</td><td class="o">${f(z.L*z.W,2)}</td></tr>`).join("");
+ $("#tb").innerHTML=[2,4].map(t=>`<tr><td class="o">${t}</td><td>${I("T",t,"t",S.th[t].t)}</td><td>${I("T",t,"pe",S.th[t].pe)}</td></tr>`).join("");
+ document.querySelectorAll("select.sz").forEach(s=>{const g=s.dataset.g;s.innerHTML=so((g=="A"?A:P).s)});
+ document.querySelectorAll('[data-g="A"],[data-g="P"]').forEach(e=>{if(e.tagName=="INPUT")e.value=(e.dataset.g=="A"?A:P)[e.dataset.k]});
+}
+function calc(){
+ const w=1+S.waste/100,bk=1+S.back/100;let T=[0,0,0,0,0,0,0,0];
+ document.querySelectorAll("#bb tr").forEach((tr,i)=>{const r=B[i];if(!r)return;const z=S.sizes[r.s],h=S.th[r.t],A_=z.L*z.W,len=r.n*z.L,fr=len*z.C*h.t*S.dens*w;
+  const v=[fr,fr*bk,r.n*A_*h.pe*w,r.n*A_*S.adh*w,r.n*A_*w,len,len/S.speed/60];
+  tr.querySelectorAll("td.o").forEach((td,j)=>td.textContent=f(v[j],j==5?0:1));T[0]+=r.n;v.forEach((x,j)=>T[j+1]+=x)});
+ $("#bf").innerHTML=`<tr><td>الإجمالي</td><td>${f(T[0],0)}</td><td></td><td></td>${T.slice(1).map((x,j)=>`<td>${f(x,j==5?0:1)}</td>`).join("")}<td></td></tr>`;
+ $("#bk").innerHTML=[["عدد الألواح",f(T[0],0),"لوح"],["ألمنيوم أمامي",f(T[1]),"كجم"],["ألمنيوم خلفي",f(T[2]),"كجم"],["بولي إيثيلين",f(T[3]),"كجم"],["فيلم لاصق",f(T[4]),"كجم"],["فيلم حماية",f(T[5]),"م²"],["زمن التشغيل",f(T[7]),"ساعة"]].map(a=>`<div class="k"><span>${a[0]}</span><b>${a[1]}</b><small>${a[2]}</small></div>`).join("");
+ const cm={};document.querySelectorAll("#cb tr").forEach((tr,i)=>{const r=K[i];if(!r)return;const len=r.w/(r.cw*r.t*S.dens),n=len/r.L/w/(r.sd=="باك"?bk:1),o=tr.querySelectorAll("td.o");o[0].textContent=f(len,0);o[1].textContent=f(n,0);const c=(r.c||"-").trim();cm[c]=cm[c]||{"وش":0,"باك":0};cm[c][r.sd]+=isFinite(n)?n:0});
+ let tot=0,tk=0;$("#cs").innerHTML=Object.keys(cm).map(c=>{const m=Math.min(cm[c]["وش"],cm[c]["باك"]);tot+=m;return `<tr><td>${c}</td><td class="o">${f(cm[c]["وش"],0)}</td><td class="o">${f(cm[c]["باك"],0)}</td><td class="o">${f(m,0)}</td></tr>`}).join("");
+ K.forEach(r=>tk+=r.w);$("#cf").innerHTML=`<tr><td>الإجمالي</td><td></td><td></td><td>${f(tot,0)}</td></tr>`;
+ $("#ck").innerHTML=[["كويلات",K.length,"كويل"],["الوزن الكلي",f(tk,0),"كجم"],["ألواح ممكنة",f(tot,0),"لوح"]].map(a=>`<div class="k"><span>${a[0]}</span><b>${a[1]}</b><small>${a[2]}</small></div>`).join("");
+ const za=S.sizes[A.s],zp=S.sizes[P.s];
+ $("#ar").textContent=f(A.w/(za.L*za.W*S.adh*w),0);$("#pr").textContent=f(P.l*P.w/(zp.L*zp.W*w),0);
+ $("#eq").innerHTML=[["ألمنيوم وش واحد للوح (كجم)","L × C × t × "+S.dens],["ألمنيوم أمامي للتشغيلة","N × L × C × t × "+S.dens+" × (1 + h)"],["ألمنيوم خلفي للتشغيلة","الأمامي × (1 + "+S.back+"%)"],["بولي إيثيلين","N × A × استهلاك البولي إيثيلين × (1 + h)"],["فيلم لاصق","N × A × "+S.adh+" × (1 + h)"],["فيلم حماية (م²)","N × A × (1 + h)"],["طول الكويل المستهلك (م)","N × L"],["زمن التشغيل (ساعة)","(N × L) ÷ "+S.speed+" ÷ 60"],["طول الكويل من وزنه (م)","الوزن ÷ (C × t × "+S.dens+")"],["ألواح من كويل وش","طول الكويل ÷ L ÷ (1 + h)"],["ألواح من كويل باك","طول الكويل ÷ L ÷ (1 + h) ÷ (1 + "+S.back+"%)"],["ألواح من رول لاصق","وزن الرول ÷ (A × "+S.adh+" × (1 + h))"],["ألواح من رول حماية","طول × عرض الرول ÷ (A × (1 + h))"],["الإنتاج/م² في جدول الإنتاج","الوزن ÷ (t × "+S.dens+")"]].map(a=>`<div class="a">${a[0]}</div><div class="b">${a[1]}</div>`).join("");
+}
+document.addEventListener("input",e=>{const t=e.target,g=t.dataset.g;if(!g)return;let v=t.type=="number"||t.dataset.num?parseFloat(t.value)||0:t.value;
+ const o={B:B[t.dataset.i],K:K[t.dataset.i],S:S,Z:S.sizes[t.dataset.i],T:S.th[t.dataset.i],A:A,P:P}[g];o[t.dataset.k]=v;
+ if(g=="Z"&&t.dataset.k=="n"){drawB();document.querySelectorAll("select.sz").forEach(s=>s.innerHTML=so((s.dataset.g=="A"?A:P).s))}
+ if(g=="Z"){const r=t.closest("tr").querySelector("td.o");const z=S.sizes[t.dataset.i];r.textContent=f(z.L*z.W,2);drawB()}
+ calc();save()});
+document.addEventListener("change",e=>{if(e.target.dataset.g=="B"&&e.target.tagName=="SELECT"){calc()}});
+document.addEventListener("click",e=>{const d=e.target.dataset;
+ if(d.del){const g=d.del[0],i=+d.del.slice(1);(g=="B"?B:K).splice(i,1);g=="B"?drawB():drawK();calc();save()}
+ if(d.t){document.querySelectorAll("nav button,section").forEach(x=>x.classList.remove("on"));e.target.classList.add("on");$("#"+d.t).classList.add("on")}});
+$("#ab").onclick=()=>{B.push({c:"",n:100,t:4,s:0});drawB();calc();save()};
+$("#ac").onclick=()=>{K.push({c:"",sd:"وش",w:1000,cw:1.32,t:0.038,L:2.8});drawK();calc();save()};
+$("#rst").onclick=()=>{try{localStorage.removeItem("clc2")}catch(e){}({S,B,K,A,P}=D());drawB();drawK();drawS();calc()};
+drawB();drawK();drawS();calc();
+</script>
+</body>
+</html>
